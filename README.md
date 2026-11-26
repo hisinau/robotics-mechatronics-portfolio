@@ -20,12 +20,13 @@
 
 | Проект | Формат | Мой вклад |
 |---|---|---|
-| [Тест дистанционного управления роботом](projects/remote-robot-control-test/remote-robot-control-test-coursework.docx) | Командный курсовой проект | Сборка робота, анализ UML-диаграмм и работа над электрической схемой. Архитектуру системы разрабатывали совместно с одногруппником. Для дистанционного управления использовались MQTT, Mosquitto и Docker. |
-| [Реечный захват для 3D-печати](projects/rack-and-pinion-gripper/rack-and-pinion-gripper-for-3d-printing-course-project.docx) | Командный курсовой проект | Разработал 3D-модель захвата в КОМПАС-3D. Электрическую схему и управляющий код подготовил одногруппник. |
+| [Тест дистанционного управления роботом](projects/remote-robot-control-test/) | Командный курсовой проект | Сборка робота, анализ UML-диаграмм и работа над электрической схемой. Архитектуру системы разрабатывали совместно с одногруппником. Для дистанционного управления использовались MQTT, Mosquitto и Docker. |
+| [Реечный захват для 3D-печати](projects/rack-and-pinion-gripper/) | Командный курсовой проект | Разработал 3D-модель захвата в КОМПАС-3D. Электрическую схему и управляющий код подготовил одногруппник. |
+| [Моделирование мобильного робота с дифференциальным приводом](projects/mobile-robot-ros2-simulation/) | Командный курсовой проект | Самостоятельно создал 3D-модель робота. Симуляцию в ROS 2 и RViz выполнял совместно с одногруппником. |
 | [Роботизированная ячейка с ABB IRB 2600](projects/abb-irb-2600-robot-cell/) | Индивидуальный проект | Самостоятельно выполнил CAD-проект ячейки, кинематический анализ и расчёты динамики и прочности, опираясь на опыт одногруппников с похожими работами. В проект входят чертежи, модели и скрипт символьных преобразований. |
-| [Фильтр Калмана](projects/kalman-filter/kalman-filter-practical-work-02.docx) | Индивидуальная лабораторная работа | Смоделировал зашумлённые данные датчика положения и фильтровал их с использованием FilterPy. |
-| [Основные операции в OpenCV](projects/opencv-image-processing/opencv-image-processing-practical-work-03.docx) | Индивидуальная лабораторная работа | Выполнил базовую обработку изображений средствами OpenCV. |
-| [Обнаружение объекта по цвету](projects/opencv-color-object-detection/opencv-color-based-object-detection-practical-work-04.docx) | Индивидуальная лабораторная работа | Реализовал поиск по цветовым маскам в BGR и HSV и определение положения найденного объекта. |
+| [Фильтр Калмана](projects/kalman-filter/) | Индивидуальная лабораторная работа | Смоделировал зашумлённые данные датчика положения и фильтровал их с использованием FilterPy. |
+| [Основные операции в OpenCV](projects/opencv-image-processing/) | Индивидуальная лабораторная работа | Выполнил базовую обработку изображений средствами OpenCV. |
+| [Обнаружение объекта по цвету](projects/opencv-color-object-detection/) | Индивидуальная лабораторная работа | Реализовал поиск по цветовым маскам в BGR и HSV и определение положения найденного объекта. |
 
 <p align="center">
   <img src="projects/abb-irb-2600-robot-cell/assets/kinematic.png" alt="Кинематическая схема робота ABB IRB 2600" width="760">
@@ -41,7 +42,7 @@
 
 ### Инструменты
 
-Python · OpenCV · SymPy · FilterPy · КОМПАС-3D · MQTT · Mosquitto · Docker
+Python · OpenCV · SymPy · FilterPy · ROS 2 · RViz · КОМПАС-3D · MQTT · Mosquitto · Docker
 
 ---
 
@@ -53,12 +54,13 @@ This repository contains coursework and practical assignments in mechatronics an
 
 | Project | Format | My contribution |
 |---|---|---|
-| [Remote robot control test](projects/remote-robot-control-test/remote-robot-control-test-coursework.docx) | Team coursework | Robot assembly, UML diagram analysis, and work on the electrical schematic. The system architecture was developed jointly with a teammate. MQTT, Mosquitto and Docker were used for remote control. |
-| [Rack-and-pinion gripper for 3D printing](projects/rack-and-pinion-gripper/rack-and-pinion-gripper-for-3d-printing-course-project.docx) | Team coursework | Designed the gripper in KOMPAS-3D. A teammate prepared the electrical schematic and control code. |
+| [Remote robot control test](projects/remote-robot-control-test/) | Team coursework | Robot assembly, UML diagram analysis, and work on the electrical schematic. The system architecture was developed jointly with a teammate. MQTT, Mosquitto and Docker were used for remote control. |
+| [Rack-and-pinion gripper for 3D printing](projects/rack-and-pinion-gripper/) | Team coursework | Designed the gripper in KOMPAS-3D. A teammate prepared the electrical schematic and control code. |
+| [Differential-drive mobile robot simulation](projects/mobile-robot-ros2-simulation/) | Team coursework | Created the robot's 3D model. Developed the ROS 2 and RViz simulation jointly with a teammate. |
 | [ABB IRB 2600 robotic cell](projects/abb-irb-2600-robot-cell/) | Individual project | Independently completed the CAD cell design, kinematic analysis, dynamics and strength calculations, drawing on classmates' experience with similar projects. Includes CAD models, drawings and a symbolic transformation script. |
-| [Kalman filter](projects/kalman-filter/kalman-filter-practical-work-02.docx) | Individual lab assignment | Simulated noisy position-sensor data and filtered it with FilterPy. |
-| [OpenCV image processing](projects/opencv-image-processing/opencv-image-processing-practical-work-03.docx) | Individual lab assignment | Performed basic image processing with OpenCV. |
-| [Color-based object detection](projects/opencv-color-object-detection/opencv-color-based-object-detection-practical-work-04.docx) | Individual lab assignment | Implemented BGR and HSV color masks and calculated the detected object's position. |
+| [Kalman filter](projects/kalman-filter/) | Individual lab assignment | Simulated noisy position-sensor data and filtered it with FilterPy. |
+| [OpenCV image processing](projects/opencv-image-processing/) | Individual lab assignment | Performed basic image processing with OpenCV. |
+| [Color-based object detection](projects/opencv-color-object-detection/) | Individual lab assignment | Implemented BGR and HSV color masks and calculated the detected object's position. |
 
 <p align="center">
   <img src="projects/abb-irb-2600-robot-cell/assets/kinematic.png" alt="ABB IRB 2600 kinematic diagram" width="760">
@@ -74,4 +76,4 @@ This repository contains coursework and practical assignments in mechatronics an
 
 ### Tools
 
-Python · OpenCV · SymPy · FilterPy · KOMPAS-3D · MQTT · Mosquitto · Docker
+Python · OpenCV · SymPy · FilterPy · ROS 2 · RViz · KOMPAS-3D · MQTT · Mosquitto · Docker
