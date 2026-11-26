@@ -29,7 +29,7 @@
 | [Обнаружение объекта по цвету](projects/opencv-color-object-detection/) | Индивидуальная лабораторная работа | Реализовал поиск по цветовым маскам в BGR и HSV и определение положения найденного объекта. |
 
 <p align="center">
-  <img src="projects/abb-irb-2600-robot-cell/assets/kinematic.png" alt="Кинематическая схема робота ABB IRB 2600" width="760">
+  <img src="projects/abb-irb-2600-robot-cell/assets/abb-intermediate-assembly-drawing.png" alt="Промежуточный сборочный чертёж ABB IRB 2600" width="900">
 </p>
 
 ### Материалы
@@ -63,7 +63,7 @@ This repository contains coursework and practical assignments in mechatronics an
 | [Color-based object detection](projects/opencv-color-object-detection/) | Individual lab assignment | Implemented BGR and HSV color masks and calculated the detected object's position. |
 
 <p align="center">
-  <img src="projects/abb-irb-2600-robot-cell/assets/kinematic.png" alt="ABB IRB 2600 kinematic diagram" width="760">
+  <img src="projects/abb-irb-2600-robot-cell/assets/abb-intermediate-assembly-drawing.png" alt="ABB IRB 2600 intermediate assembly drawing" width="900">
 </p>
 
 ### Materials
