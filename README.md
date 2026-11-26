@@ -28,9 +28,12 @@
 | [Основные операции в OpenCV](projects/opencv-image-processing/) | Индивидуальная лабораторная работа | Выполнил базовую обработку изображений средствами OpenCV. |
 | [Обнаружение объекта по цвету](projects/opencv-color-object-detection/) | Индивидуальная лабораторная работа | Реализовал поиск по цветовым маскам в BGR и HSV и определение положения найденного объекта. |
 
-<p align="center">
-  <img src="projects/abb-irb-2600-robot-cell/assets/abb-intermediate-assembly-drawing.png" alt="Промежуточный сборочный чертёж ABB IRB 2600" width="900">
-</p>
+<table>
+  <tr>
+    <td align="center"><img src="projects/abb-irb-2600-robot-cell/assets/abb-intermediate-assembly-drawing.png" alt="Промежуточный сборочный чертёж ABB IRB 2600" width="450"><br>Сборочный чертёж ABB IRB 2600</td>
+    <td align="center"><img src="projects/mobile-robot-ros2-simulation/assets/mobile-robot-portfolio-preview.png" alt="Трёхмерная модель мобильного робота" width="450"><br>Модель мобильного робота</td>
+  </tr>
+</table>
 
 ### Материалы
 
@@ -62,9 +65,12 @@ This repository contains coursework and practical assignments in mechatronics an
 | [OpenCV image processing](projects/opencv-image-processing/) | Individual lab assignment | Performed basic image processing with OpenCV. |
 | [Color-based object detection](projects/opencv-color-object-detection/) | Individual lab assignment | Implemented BGR and HSV color masks and calculated the detected object's position. |
 
-<p align="center">
-  <img src="projects/abb-irb-2600-robot-cell/assets/abb-intermediate-assembly-drawing.png" alt="ABB IRB 2600 intermediate assembly drawing" width="900">
-</p>
+<table>
+  <tr>
+    <td align="center"><img src="projects/abb-irb-2600-robot-cell/assets/abb-intermediate-assembly-drawing.png" alt="ABB IRB 2600 intermediate assembly drawing" width="450"><br>ABB IRB 2600 assembly drawing</td>
+    <td align="center"><img src="projects/mobile-robot-ros2-simulation/assets/mobile-robot-portfolio-preview.png" alt="3D model of a mobile robot" width="450"><br>Mobile robot model</td>
+  </tr>
+</table>
 
 ### Materials
 
